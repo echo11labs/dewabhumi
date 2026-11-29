@@ -1,0 +1,15 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+SEED 14791 | 1416 ms | start (203, 234) | resources 2825 | vegetation 3882 | aaaa3bac6295fe503701d6b77d5f5cd163bac4723c26cedd5dcff3b41f5cb45f
+SEED 0 | 1398 ms | start (291, 205) | resources 2928 | vegetation 3996 | 5f33c2053e62c5e3a64bd8c65e2975988d09aed60606794a35ada72bf1cf9fcd
+SEED 1 | 1389 ms | start (153, 205) | resources 3026 | vegetation 4047 | 0cdaac25db1d93c795dff1a2ee3610d8f2c1916d64c47ba5d51d35727fa848fc
+SEED 2 | 1414 ms | start (302, 89) | resources 2952 | vegetation 4051 | f586eb237dcc974e12b23da569eb351a15011b8d0b59d7051332e133be2f0dd8
+SEED 17 | 1403 ms | start (224, 147) | resources 2993 | vegetation 4039 | 65f3327d406448780b25bc410b945d7c5c196faa237dec7a966dba1799f7f6f2
+SEED 42 | 1422 ms | start (285, 263) | resources 3023 | vegetation 4068 | 2ada77a256d84cbb6131f02cde166add2d9c3ae30af17490955477883539c6fb
+SEED 12345 | 1398 ms | start (221, 292) | resources 2791 | vegetation 3906 | 52b0d615defdb26f1677776eeda2f1294b6be376367e8e6c3f55e2f794ddd8b4
+SEED -901 | 1401 ms | start (278, 205) | resources 3121 | vegetation 4123 | d2831309549970211bd92ce2315da5e8c14129cf951b677996de15a6c68b8218
+SEED 20261128 | 1404 ms | start (277, 234) | resources 3017 | vegetation 4109 | 03f886cf86eaa73e1fa6ccf63513474d63930110023e7b8cccc5b83aedf813db
+SEED 2147483647 | 1395 ms | start (294, 292) | resources 2810 | vegetation 3789 | aad0d9c1016b07c0e04a5fc1e706cd984cad247d328306a6dfb3b7916ebabc09
+SEED -1 | 1393 ms | start (229, 118) | resources 3035 | vegetation 4102 | 521239bdb0a27c8dbab25109afdeeb43bfdc2b66face23eea661b571345fd8ad
+SAVE verified: aaaa3bac6295fe503701d6b77d5f5cd163bac4723c26cedd5dcff3b41f5cb45f | entity { "id": "test-household-a", "definition": "jhupro", "origin": (201, 232) }
+264 checks, 0 failures, 11 fixed seeds

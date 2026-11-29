@@ -1,0 +1,13 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3060
+
+WARNING: instance_reset_physics_interpolation() is deprecated.
+   at: _instance_reset_physics_interpolation_bind_compat_104269 (servers/rendering/rendering_server.compat.inc:58)
+P02 seed=14791 generation_ms=1211 publish_ms=4014 startup_ms=5241 resources=2825 vegetation=3882 start=(203, 234) regions=9
+P04 fixture people=500 buildings=25 started={ "deliver": 7, "build": 1, "drink": 2, "gather": 1 }
+P04 PERF people=500 speed=1x duration=8.504 sim_seconds=8.60 fps=176.86 p95=6.970 p99=13.057 sim_ms_per_tick=6.776 max_tick_ms=37.015 nav_requests=174 nav_ms=15.834 jobs_peak=368 jobs_done=111 jobs_per_sim_hour=774.42 retries=7 old_jobs=0 world_gpu_ms=3.666 gpu_mib=299.5 conserved=true
+P04 work { "deliver": 10, "build": 3, "drink": 78, "gather": 40 } failures { "Destination unreachable.": 163 }
+P04 PERF people=500 speed=4x duration=8.502 sim_seconds=34.00 fps=175.49 p95=8.863 p99=11.734 sim_ms_per_tick=3.363 max_tick_ms=37.015 nav_requests=179 nav_ms=28.370 jobs_peak=418 jobs_done=555 jobs_per_sim_hour=979.41 retries=79 old_jobs=0 world_gpu_ms=3.613 gpu_mib=299.8 conserved=true
+P04 work { "deliver": 52, "build": 6, "drink": 332, "gather": 144, "haul": 32, "eat": 162 } failures { "Destination unreachable.": 247 }
+WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+   at: cleanup (core/object/object.cpp:2663)
