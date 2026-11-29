@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://world/world_definition_table.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+entries = {
+"jhupro":{"complete":"res://assets/art_direction/jhupro_aged.glb","foundation":"","frame":"","walls":""},
+"kuti":{"complete":"res://assets/art_direction/kuti_fresh.glb","foundation":"","frame":"","walls":""},
+"granary":{"complete":"res://assets/art_direction/granary_dark.glb","foundation":"","frame":"","walls":""},
+"chhapro":{"complete":"res://assets/art_direction/chhapro_aged.glb","foundation":"","frame":"","walls":""},
+"goth":{"complete":"res://assets/art_direction/goth_dark.glb","foundation":"","frame":"","walls":""},
+"material_yard":{"complete":"res://assets/art_direction/granary_aged.glb","foundation":"","frame":"","walls":""},
+"wood_shelter":{"complete":"res://assets/art_direction/chhapro_dark.glb","foundation":"","frame":"","walls":""},
+"workshop":{"complete":"res://assets/art_direction/workshop_dark.glb","foundation":"","frame":"","walls":""}
+}

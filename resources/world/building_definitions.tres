@@ -1,0 +1,31 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://world/world_definition_table.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+entries = {
+"jhupro": {"name":"Jhupro", "category":"housing", "footprint":Vector2i(4,4),
+"requirements":{"timber":14,"clay":8}, "capacity":4,
+"placement":{"max_slope":0.12,"max_relief":0.48,"requires_access":true},
+"interaction_offset":Vector2i(1,4), "collision":Rect2i(0,0,4,4)},
+"kuti": {"name":"Kuti", "category":"housing", "footprint":Vector2i(5,5),
+"requirements":{"timber":20,"stone":11,"clay":14}, "capacity":6,
+"placement":{"max_slope":0.10,"max_relief":0.45,"requires_access":true},
+"interaction_offset":Vector2i(2,5), "collision":Rect2i(0,0,5,5)},
+"granary": {"name":"Granary", "category":"storage", "footprint":Vector2i(4,4),
+"requirements":{"timber":17,"stone":5}, "capacity":240,
+"placement":{"max_slope":0.14,"max_relief":0.56,"requires_access":true},
+"interaction_offset":Vector2i(1,4), "collision":Rect2i(0,0,4,4)},
+"chhapro": {"name":"Chhapro","category":"livestock","footprint":Vector2i(4,5),"requirements":{"timber":16},"capacity":4,"tool":"building","placement":{"max_slope":0.14,"max_relief":0.58,"requires_access":true}},
+"goth": {"name":"Goth","category":"livestock","footprint":Vector2i(5,6),"requirements":{"timber":24},"capacity":8,"tool":"building","placement":{"max_slope":0.14,"max_relief":0.58,"requires_access":true}},
+"material_yard": {"name":"Material storage yard","category":"storage","footprint":Vector2i(5,4),"requirements":{"timber":12},"capacity":120,"tool":"building","placement":{"max_slope":0.14,"max_relief":0.58,"requires_access":true}},
+"workshop": {"name":"Basic workshop","category":"production","footprint":Vector2i(5,6),"requirements":{"timber":28},"capacity":2,"tool":"building","placement":{"max_slope":0.14,"max_relief":0.58,"requires_access":true}},
+"wood_shelter": {"name":"Wood gathering shelter","category":"production","footprint":Vector2i(4,5),"requirements":{"timber":16},"capacity":3,"tool":"building","placement":{"max_slope":0.14,"max_relief":0.58,"requires_access":true}},
+"road": {"name":"Footpath","category":"infrastructure","footprint":Vector2i(1,1),"requirements":{"timber":1},"capacity":0,"tool":"road","placement":{"max_slope":0.14,"max_relief":0.58,"requires_access":true}},
+"fence": {"name":"Fence","category":"infrastructure","footprint":Vector2i(1,1),"requirements":{"timber":2},"capacity":0,"tool":"fence","placement":{"max_slope":0.14,"max_relief":0.58,"requires_access":true}},
+"gate": {"name":"Gate","category":"infrastructure","footprint":Vector2i(1,1),"requirements":{"timber":4},"capacity":0,"tool":"gate","placement":{"max_slope":0.14,"max_relief":0.58,"requires_access":true}},
+"bridge": {"name":"Timber bridge","category":"infrastructure","footprint":Vector2i(1,1),"requirements":{"timber":20},"capacity":0,"tool":"bridge","placement":{"max_slope":0.14,"max_relief":0.58,"requires_access":true}},
+"field": {"name":"Agricultural field","category":"agriculture","footprint":Vector2i(1,1),"requirements":{"timber":0},"capacity":0,"tool":"field","placement":{"max_slope":0.14,"max_relief":0.58,"requires_access":true}},
+"enclosure": {"name":"Livestock enclosure","category":"livestock","footprint":Vector2i(1,1),"requirements":{"timber":10},"capacity":0,"tool":"enclosure","placement":{"max_slope":0.14,"max_relief":0.58,"requires_access":true}}
+}

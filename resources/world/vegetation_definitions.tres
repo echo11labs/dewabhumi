@@ -1,0 +1,22 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://world/world_definition_table.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+entries = {
+"tree0":{"category":"broadleaf", "yield":33, "collision_radius":0.38},
+"tree1":{"category":"broadleaf", "yield":33, "collision_radius":0.38},
+"tree2":{"category":"broadleaf", "yield":33, "collision_radius":0.38},
+"tree3":{"category":"broadleaf", "yield":33, "collision_radius":0.38},
+"tree4":{"category":"broadleaf", "yield":33, "collision_radius":0.38},
+"tree5":{"category":"young broadleaf", "yield":14, "collision_radius":0.24},
+"tree6":{"category":"young broadleaf", "yield":14, "collision_radius":0.24},
+"tree7":{"category":"young broadleaf", "yield":14, "collision_radius":0.24},
+"bush0":{"category":"shrub", "yield":0, "collision_radius":0.0},
+"bush1":{"category":"shrub", "yield":0, "collision_radius":0.0},
+"bush2":{"category":"shrub", "yield":0, "collision_radius":0.0},
+"bush3":{"category":"shrub", "yield":0, "collision_radius":0.0},
+"reeds":{"category":"bank reeds", "yield":0, "collision_radius":0.0},
+"tuft":{"category":"grass tuft", "yield":0, "collision_radius":0.0}
+}

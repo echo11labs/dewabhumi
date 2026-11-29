@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="WorldDefinitionTable" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://world/world_definition_table.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+entries = {
+"millet": {"id":"millet","name":"Millet (Kodo)","seed":"millet_seed","harvest":"millet","seasons":["spring","monsoon"],"duration":240,"min_moisture":0.24,"max_moisture":0.85,"min_fertility":0.20,"prep_work":14,"sow_work":10,"harvest_work":16,"tend_work":6,"seed_per_cell":0.25,"yield_per_cell":1.40,"seed_return_ratio":0.22,"nutrient_cost":0.12,"storage":"grain","gold_mature":true},
+"rice": {"id":"rice","name":"Rice (Dhan)","seed":"rice_seed","harvest":"rice","seasons":["monsoon","spring"],"duration":300,"min_moisture":0.44,"max_moisture":0.98,"min_fertility":0.32,"prep_work":18,"sow_work":14,"harvest_work":20,"tend_work":8,"seed_per_cell":0.30,"yield_per_cell":1.85,"seed_return_ratio":0.24,"nutrient_cost":0.16,"storage":"grain","gold_mature":true},
+"barley": {"id":"barley","name":"Barley (Jau)","seed":"barley_seed","harvest":"barley","seasons":["autumn","winter","spring"],"duration":220,"min_moisture":0.16,"max_moisture":0.74,"min_fertility":0.18,"prep_work":12,"sow_work":10,"harvest_work":14,"tend_work":5,"seed_per_cell":0.25,"yield_per_cell":1.30,"seed_return_ratio":0.22,"nutrient_cost":0.10,"storage":"grain","gold_mature":true}
+}

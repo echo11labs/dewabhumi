@@ -1,0 +1,22 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://world/world_definition_table.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+entries = {
+"tree0":{"mesh":"res://assets/production/broadleaf/broadleaf_0.glb","lod":""},
+"tree1":{"mesh":"res://assets/production/broadleaf/broadleaf_1.glb","lod":""},
+"tree2":{"mesh":"res://assets/production/broadleaf/broadleaf_2.glb","lod":""},
+"tree3":{"mesh":"res://assets/production/broadleaf/broadleaf_3.glb","lod":""},
+"tree4":{"mesh":"res://assets/production/broadleaf/broadleaf_4.glb","lod":""},
+"tree5":{"mesh":"res://assets/production/broadleaf/broadleaf_5.glb","lod":""},
+"tree6":{"mesh":"res://assets/production/broadleaf/broadleaf_6.glb","lod":""},
+"tree7":{"mesh":"res://assets/production/broadleaf/broadleaf_7.glb","lod":""},
+"bush0":{"mesh":"res://assets/recovery/bush0.glb","lod":""},
+"bush1":{"mesh":"res://assets/recovery/bush1.glb","lod":""},
+"bush2":{"mesh":"res://assets/recovery/bush2.glb","lod":""},
+"bush3":{"mesh":"res://assets/recovery/bush3.glb","lod":""},
+"reeds":{"mesh":"res://assets/production/valley/bank_reeds.glb","lod":"res://assets/production/valley/bank_reeds_lod.glb"},
+"tuft":{"mesh":"res://assets/production/valley/grass_tuft.glb","lod":"res://assets/production/valley/grass_tuft_lod.glb"}
+}

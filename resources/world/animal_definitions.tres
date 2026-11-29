@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="WorldDefinitionTable" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://world/world_definition_table.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+entries = {
+"cattle": {"id":"cattle","name":"Cattle","juvenile_ticks":480,"max_age_ticks":4800,"hunger_rate":0.42,"thirst_rate":0.52,"energy_rate":0.34,"graze_nutrition":34.0,"graze_biomass":1.2,"drink_amount":42.0,"rest_recovery":48.0,"milk_interval":90,"milk_yield":2,"manure_interval":80,"manure_yield":1,"gestation_ticks":300,"breeding_cooldown":360,"min_milk_health":55.0,"min_breed_health":68.0,"move_speed":1.75}
+}

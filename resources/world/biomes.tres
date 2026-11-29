@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://world/world_definition_table.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+entries = {
+0:{"name":"Fertile grassland","texture":0,"color":Color(0.4863,0.6078,0.3451,1)},
+1:{"name":"Dry grassland","texture":1,"color":Color(0.6471,0.6078,0.3804,1)},
+2:{"name":"Broadleaf woodland","texture":3,"color":Color(0.2392,0.4118,0.2471,1)},
+3:{"name":"Riverine woodland","texture":0,"color":Color(0.2941,0.5020,0.3765,1)},
+4:{"name":"Wetland","texture":6,"color":Color(0.4039,0.5961,0.5451,1)},
+5:{"name":"Exposed soil","texture":2,"color":Color(0.5804,0.4627,0.3451,1)},
+6:{"name":"Rocky ground","texture":7,"color":Color(0.5176,0.4980,0.4510,1)}
+}
