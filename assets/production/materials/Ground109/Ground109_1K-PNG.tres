@@ -1,0 +1,19 @@
+[gd_resource type="StandardMaterial3D" load_steps=6 format=3 uid="acg_59karqf8"]
+
+[ext_resource type="Texture2D" uid="uid://acg_2v0xu3ef" id="Color" path="./Ground109_1K-PNG_Color.png"]
+[ext_resource type="Texture2D" uid="uid://acg_6xnzfa47" id="AmbientOcclusion" path="./Ground109_1K-PNG_AmbientOcclusion.png"]
+[ext_resource type="Texture2D" uid="uid://acg_wbyqminu" id="Displacement" path="./Ground109_1K-PNG_Displacement.png"]
+[ext_resource type="Texture2D" uid="uid://acg_h43u56sa" id="Roughness" path="./Ground109_1K-PNG_Roughness.png"]
+[ext_resource type="Texture2D" uid="uid://acg_2kfnwj8h" id="NormalGL" path="./Ground109_1K-PNG_NormalGL.png"]
+[resource]
+albedo_texture = ExtResource("Color")
+ao_enabled = true
+ao_texture = ExtResource("AmbientOcclusion")
+ao_texture_channel = 4
+roughness_texture = ExtResource("Roughness")
+roughness_texture_channel = 4
+normal_texture = ExtResource("NormalGL")
+normal_enabled = true
+heightmap_texture = ExtResource("Displacement")
+heightmap_scale = 1.0
+heightmap_enabled = true

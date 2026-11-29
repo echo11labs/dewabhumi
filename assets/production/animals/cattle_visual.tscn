@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/production/animals/cow_styloo.glb" id="1_cow"]
+
+[node name="CattleVisual" type="Node3D"]
+
+[node name="Cow" parent="." instance=ExtResource("1_cow")]
+transform = Transform3D(-0.7, 0, 0, 0, 0.7, 0, 0, 0, -0.7, 0, 0, 0)

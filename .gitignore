@@ -1,0 +1,36 @@
+# Godot generated caches and import metadata caches
+/.godot/
+*.translation
+
+# Local builds, exports, checkpoints, agent scratch files and frame dumps
+/.local/
+/.freebuff/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# Export artefacts (built on demand, never committed)
+*.exe
+*.pck
+*.console.exe
+export_output/
+
+# Temporary downloads and scratch captures
+*.tmp
+*.temp
+/tmp/
+
+# Local machine overrides and secrets
+.env
+.env.*
+*.secret
+*.key
+*.pem
+credentials.json
+
+# Keep reference imports small: only Godot's .import sidecars are ignored
+/references/*.import
