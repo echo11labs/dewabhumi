@@ -1,0 +1,51 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS: Schema 2 opens without manufacturing population or stock
+PASS: 12 persistent unique people in four households
+PASS: Start without permanent structures
+PASS: Transfer obeys capacity and conserves stock
+PASS: Negative stock forbidden
+PASS: Pause stops authoritative updates
+PASS: 4× clock advances four fixed ticks
+PASS: Place material_yard
+PASS: Place jhupro
+PASS: Place workshop
+ACCESS timber 65
+ACCESS stone 0
+ACCESS clay 10
+ACCESS food 7
+ACCESS water 3
+TICK 105 stage=2 jobs=11 complete={ "deliver": 6, "build": 4 } failures={  }
+PASS: Save with jobs in flight
+PASS: Save preserves active jobs, residents, inventories and reservations
+TICK 355 stage=4 jobs=1 complete={ "deliver": 10, "build": 9, "gather": 12, "drink": 12, "eat": 12 } failures={  }
+TICK 755 stage=4 jobs=5 complete={ "deliver": 12, "build": 12, "gather": 16, "drink": 32, "eat": 24, "rest": 12, "produce": 2 } failures={  }
+TICK 1505 stage=4 jobs=10 complete={ "deliver": 16, "build": 12, "gather": 27, "drink": 61, "eat": 48, "rest": 31, "produce": 12, "haul_goods": 2 } failures={  }
+TICK 2504 stage=4 jobs=4 complete={ "deliver": 22, "build": 12, "gather": 42, "drink": 108, "eat": 83, "rest": 53, "produce": 23, "haul_goods": 5 } failures={  }
+PASS: Physical deliveries and labor complete a Jhupro after reload
+PASS: Workers complete storage yard
+PASS: Material delivery and four construction stages executed
+PASS: Gather actual timber
+PASS: Needs use inventories and rest destinations
+PASS: Collect freshwater from a reachable riverbank
+PASS: Workshop produces building material
+PASS: Whole household assigned within four-place capacity
+PASS: Completed home demolition succeeds
+PASS: Demolition clears home assignments
+PASS: Concurrent jobs never reserve more than available source stock
+PASS: Depleted timber records schedule explicit regrowth
+PASS: Tree deposit stays depleted until scheduled regrowth
+PASS: Scheduled regrowth updates the authoritative standing resource
+PASS: Open gate available to worker routes
+PASS: Closed gate invalidates cached worker routes
+PASS: Replacing a building GLB leaves live economy records intact
+PASS: Demolition cancels live reservations for a construction site
+RESOURCE DELTAS { "timber": 0, "stone": 0, "clay": 0, "food": 0, "water": 0, "tools": 0, "worked_timber": 0 }
+PASS: All stock reconciles with explicit sources and sinks
+PASS: No abandoned job job-00000341
+PASS: No abandoned job job-00000346
+PASS: No abandoned job job-00000352
+PASS: No abandoned job job-00000353
+PASS: Unreachable riverbank rejected before a bridge is committed
+PASS: Worker navigation follows validated bridge
+P04 RESULTS: 37 checks, 0 failures.

@@ -1,0 +1,20 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+WARNING: instance_reset_physics_interpolation() is deprecated.
+   at: _instance_reset_physics_interpolation_bind_compat_104269 (servers/rendering/rendering_server.compat.inc:58)
+   GDScript backtrace (most recent call first):
+       [0] build (res://scenes/world/world_terrain_presentation.gd:23)
+       [1] _present (res://scenes/world/world_demo.gd:272)
+       [2] _ready (res://scenes/world/world_demo.gd:56)
+       [3] _run (res://tests/p02_presentation_test.gd:13)
+P02 headless world ready, regions=9
+PASS: One native playable region and eight surroundings
+PASS: Playable native region exists
+PASS: Native and logical terrain height agree
+PASS: Existing native tree transforms found
+PASS: Harvest updates WorldData and Terrain3DInstancer
+PASS: Exactly one tree transform removed
+PASS: Regrowth restores resource and instancing
+PASS: Exactly one tree transform restored
+PASS: The plant and resource IDs survive both operations
+Native terrain and instancer checks: 9 passed, 0 failures
