@@ -1,0 +1,6 @@
+khair.glb: triangles=2204 surfaces=1 vertex_color=True
+khair_lod.glb: triangles=835 surfaces=1 vertex_color=True
+peepal.glb: triangles=2204 surfaces=1 vertex_color=True
+peepal_lod.glb: triangles=835 surfaces=1 vertex_color=True
+sal.glb: triangles=2204 surfaces=1 vertex_color=True
+sal_lod.glb: triangles=835 surfaces=1 vertex_color=True
