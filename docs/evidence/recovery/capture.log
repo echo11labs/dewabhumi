@@ -1,0 +1,90 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3060
+
+WARNING: instance_reset_physics_interpolation() is deprecated.
+   at: _instance_reset_physics_interpolation_bind_compat_104269 (servers/rendering/rendering_server.compat.inc:58)
+   GDScript backtrace (most recent call first):
+       [0] _rebuild_ground (res://scenes/recovery/settlement.gd:164)
+       [1] _ready (res://scenes/recovery/settlement.gd:72)
+Recovery seed 14791 | 16 buildings | 3 fields | 2 enclosures | 16 vegetation batches.
+res://docs/evidence/recovery/settlement-540p.png -> OK
+res://docs/evidence/recovery/settlement-720p.png -> OK
+res://docs/evidence/recovery/settlement-1080p.png -> OK
+res://docs/evidence/recovery/zoom-30m.png -> OK
+res://docs/evidence/recovery/zoom-60m.png -> OK
+res://docs/evidence/recovery/zoom-120m.png -> OK
+res://docs/evidence/recovery/architecture.png -> OK
+res://docs/evidence/recovery/vegetation.png -> OK
+res://docs/evidence/recovery/river.png -> OK
+res://docs/evidence/recovery/fields.png -> OK
+res://.local/recovery-pan/frame-000.png -> OK
+res://.local/recovery-pan/frame-001.png -> OK
+res://.local/recovery-pan/frame-002.png -> OK
+res://.local/recovery-pan/frame-003.png -> OK
+res://.local/recovery-pan/frame-004.png -> OK
+res://.local/recovery-pan/frame-005.png -> OK
+res://.local/recovery-pan/frame-006.png -> OK
+res://.local/recovery-pan/frame-007.png -> OK
+res://.local/recovery-pan/frame-008.png -> OK
+res://.local/recovery-pan/frame-009.png -> OK
+res://.local/recovery-pan/frame-010.png -> OK
+res://.local/recovery-pan/frame-011.png -> OK
+res://.local/recovery-pan/frame-012.png -> OK
+res://.local/recovery-pan/frame-013.png -> OK
+res://.local/recovery-pan/frame-014.png -> OK
+res://.local/recovery-pan/frame-015.png -> OK
+res://.local/recovery-pan/frame-016.png -> OK
+res://.local/recovery-pan/frame-017.png -> OK
+res://.local/recovery-pan/frame-018.png -> OK
+res://.local/recovery-pan/frame-019.png -> OK
+res://.local/recovery-pan/frame-020.png -> OK
+res://.local/recovery-pan/frame-021.png -> OK
+res://.local/recovery-pan/frame-022.png -> OK
+res://.local/recovery-pan/frame-023.png -> OK
+res://.local/recovery-pan/frame-024.png -> OK
+res://.local/recovery-pan/frame-025.png -> OK
+res://.local/recovery-pan/frame-026.png -> OK
+res://.local/recovery-pan/frame-027.png -> OK
+res://.local/recovery-pan/frame-028.png -> OK
+res://.local/recovery-pan/frame-029.png -> OK
+res://.local/recovery-pan/frame-030.png -> OK
+res://.local/recovery-pan/frame-031.png -> OK
+res://.local/recovery-pan/frame-032.png -> OK
+res://.local/recovery-pan/frame-033.png -> OK
+res://.local/recovery-pan/frame-034.png -> OK
+res://.local/recovery-pan/frame-035.png -> OK
+res://.local/recovery-pan/frame-036.png -> OK
+res://.local/recovery-pan/frame-037.png -> OK
+res://.local/recovery-pan/frame-038.png -> OK
+res://.local/recovery-pan/frame-039.png -> OK
+res://.local/recovery-pan/frame-040.png -> OK
+res://.local/recovery-pan/frame-041.png -> OK
+res://.local/recovery-pan/frame-042.png -> OK
+res://.local/recovery-pan/frame-043.png -> OK
+res://.local/recovery-pan/frame-044.png -> OK
+res://.local/recovery-pan/frame-045.png -> OK
+res://.local/recovery-pan/frame-046.png -> OK
+res://.local/recovery-pan/frame-047.png -> OK
+res://.local/recovery-pan/frame-048.png -> OK
+res://.local/recovery-pan/frame-049.png -> OK
+res://.local/recovery-pan/frame-050.png -> OK
+res://.local/recovery-pan/frame-051.png -> OK
+res://.local/recovery-pan/frame-052.png -> OK
+res://.local/recovery-pan/frame-053.png -> OK
+res://.local/recovery-pan/frame-054.png -> OK
+res://.local/recovery-pan/frame-055.png -> OK
+res://.local/recovery-pan/frame-056.png -> OK
+res://.local/recovery-pan/frame-057.png -> OK
+res://.local/recovery-pan/frame-058.png -> OK
+res://.local/recovery-pan/frame-059.png -> OK
+res://.local/recovery-pan/frame-060.png -> OK
+res://.local/recovery-pan/frame-061.png -> OK
+res://.local/recovery-pan/frame-062.png -> OK
+res://.local/recovery-pan/frame-063.png -> OK
+64-frame camera pan | max camera-plane pixel-grid error 0.000212 px
+res://docs/evidence/recovery/asset-showcase.png -> OK
+res://docs/evidence/recovery/material-showcase.png -> OK
+res://docs/evidence/recovery/field-stage-0.png -> OK
+res://docs/evidence/recovery/field-stage-1.png -> OK
+res://docs/evidence/recovery/field-stage-2.png -> OK
+res://docs/evidence/recovery/field-stage-3.png -> OK
