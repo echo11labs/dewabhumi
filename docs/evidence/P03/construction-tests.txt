@@ -1,0 +1,81 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS: Out-of-bounds footprint
+PASS: Wet footprint rejected
+PASS: Unbridged river is blocked
+PASS: Find workshop site
+PASS: Rotation swaps non-square footprint
+PASS: Cancelled proposal leaves persistent data unchanged
+PASS: Create a planned site
+PASS: Reject occupied footprint
+PASS: Planned construction blocks traversal
+PASS: Advance to foundation
+PASS: Local grade recorded
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Grade remains inside footprint
+PASS: Advance construction stage 2
+PASS: Advance construction stage 3
+PASS: Advance construction stage 4
+PASS: Completed work has no further dev stage
+PASS: Completed structure requires confirmation
+PASS: Valid construction spans a logical chunk seam
+PASS: Cross-chunk occupancy stays continuous
+PASS: Steep terrain rejected
+PASS: Road drawn with intermediate point
+PASS: Road geometry and traversable graph agree
+PASS: Road intersection shares navigable cells
+PASS: Removing one road preserves shared intersection
+PASS: Redraw keeps the road ID
+PASS: Connected fence created
+PASS: Fence blocks its cell
+PASS: Open gate permits traversal
+PASS: Closed gate blocks traversal
+PASS: Reopened gate restores traversal
+PASS: Find aligned dry approaches
+PASS: Bridge validates recorded channel and span
+PASS: Bridge creates a direct logical water crossing
+PASS: Field designation uses suitable cells
+PASS: Record fertility and moisture
+PASS: Field overlap rejected
+PASS: Field edit retains persistent ID
+PASS: Self-intersecting polygon rejected
+PASS: Enclosure has a fenced boundary and access
+PASS: Enclosure capacity and reachable gate
+PASS: Replace building GLB
+PASS: Replace fence mesh
+PASS: Visual replacement leaves records and occupancy unchanged
+PASS: Save schema 2 snapshot
+PASS: Reload exact structure, grade, gate and infrastructure state 
+PASS: Fence demolition removes dependent gate records and traversal barriers
+PASS: Confirmed removal releases occupancy
+PASS: Removal retains an explicit cancelled lifecycle record
+PASS: Schema 1 loads without modifying its original file
+P03 RESULTS: 78 checks, 0 failures.

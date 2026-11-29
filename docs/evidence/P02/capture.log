@@ -1,0 +1,112 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3060
+
+WARNING: instance_reset_physics_interpolation() is deprecated.
+   at: _instance_reset_physics_interpolation_bind_compat_104269 (servers/rendering/rendering_server.compat.inc:58)
+   GDScript backtrace (most recent call first):
+       [0] build (res://scenes/world/world_terrain_presentation.gd:23)
+       [1] _present (res://scenes/world/world_demo.gd:267)
+       [2] _generate (res://scenes/world/world_demo.gd:238)
+P02 seed=14791 generation_ms=1477 publish_ms=3237 startup_ms=4727 resources=2825 vegetation=3882 start=(203, 234) regions=9
+res://docs/evidence/P02/jhupro-before.png -> OK
+res://docs/evidence/P02/jhupro-after.png -> OK
+res://docs/evidence/P02/starting-location.png -> OK
+res://docs/evidence/P02/overlay-elevation.png -> OK
+res://docs/evidence/P02/overlay-biomes.png -> OK
+res://docs/evidence/P02/overlay-fertility.png -> OK
+res://docs/evidence/P02/overlay-moisture.png -> OK
+res://docs/evidence/P02/overlay-farm-suitability.png -> OK
+res://docs/evidence/P02/overlay-resources.png -> OK
+res://docs/evidence/P02/overlay-buildability.png -> OK
+res://docs/evidence/P02/overlay-starting-sites.png -> OK
+res://docs/evidence/P02/overlay-traversal.png -> OK
+res://docs/evidence/P02/seed-14791.png -> OK
+P02 seed=42 generation_ms=1588 publish_ms=2935 startup_ms=20052 resources=3023 vegetation=4068 start=(285, 263) regions=9
+res://docs/evidence/P02/seed-42.png -> OK
+P02 seed=20261128 generation_ms=1604 publish_ms=3119 startup_ms=25374 resources=3017 vegetation=4109 start=(277, 234) regions=9
+res://docs/evidence/P02/seed-20261128.png -> OK
+res://.local/p02-pan/frame-000.png -> OK
+res://.local/p02-pan/frame-001.png -> OK
+res://.local/p02-pan/frame-002.png -> OK
+res://.local/p02-pan/frame-003.png -> OK
+res://.local/p02-pan/frame-004.png -> OK
+res://.local/p02-pan/frame-005.png -> OK
+res://.local/p02-pan/frame-006.png -> OK
+res://.local/p02-pan/frame-007.png -> OK
+res://.local/p02-pan/frame-008.png -> OK
+res://.local/p02-pan/frame-009.png -> OK
+res://.local/p02-pan/frame-010.png -> OK
+res://.local/p02-pan/frame-011.png -> OK
+res://.local/p02-pan/frame-012.png -> OK
+res://.local/p02-pan/frame-013.png -> OK
+res://.local/p02-pan/frame-014.png -> OK
+res://.local/p02-pan/frame-015.png -> OK
+res://.local/p02-pan/frame-016.png -> OK
+res://.local/p02-pan/frame-017.png -> OK
+res://.local/p02-pan/frame-018.png -> OK
+res://.local/p02-pan/frame-019.png -> OK
+res://.local/p02-pan/frame-020.png -> OK
+res://.local/p02-pan/frame-021.png -> OK
+res://.local/p02-pan/frame-022.png -> OK
+res://.local/p02-pan/frame-023.png -> OK
+res://.local/p02-pan/frame-024.png -> OK
+res://.local/p02-pan/frame-025.png -> OK
+res://.local/p02-pan/frame-026.png -> OK
+res://.local/p02-pan/frame-027.png -> OK
+res://.local/p02-pan/frame-028.png -> OK
+res://.local/p02-pan/frame-029.png -> OK
+res://.local/p02-pan/frame-030.png -> OK
+res://.local/p02-pan/frame-031.png -> OK
+res://.local/p02-pan/frame-032.png -> OK
+res://.local/p02-pan/frame-033.png -> OK
+res://.local/p02-pan/frame-034.png -> OK
+res://.local/p02-pan/frame-035.png -> OK
+res://.local/p02-pan/frame-036.png -> OK
+res://.local/p02-pan/frame-037.png -> OK
+res://.local/p02-pan/frame-038.png -> OK
+res://.local/p02-pan/frame-039.png -> OK
+res://.local/p02-pan/frame-040.png -> OK
+res://.local/p02-pan/frame-041.png -> OK
+res://.local/p02-pan/frame-042.png -> OK
+res://.local/p02-pan/frame-043.png -> OK
+res://.local/p02-pan/frame-044.png -> OK
+res://.local/p02-pan/frame-045.png -> OK
+res://.local/p02-pan/frame-046.png -> OK
+res://.local/p02-pan/frame-047.png -> OK
+res://.local/p02-pan/frame-048.png -> OK
+res://.local/p02-pan/frame-049.png -> OK
+res://.local/p02-pan/frame-050.png -> OK
+res://.local/p02-pan/frame-051.png -> OK
+res://.local/p02-pan/frame-052.png -> OK
+res://.local/p02-pan/frame-053.png -> OK
+res://.local/p02-pan/frame-054.png -> OK
+res://.local/p02-pan/frame-055.png -> OK
+res://.local/p02-pan/frame-056.png -> OK
+res://.local/p02-pan/frame-057.png -> OK
+res://.local/p02-pan/frame-058.png -> OK
+res://.local/p02-pan/frame-059.png -> OK
+res://.local/p02-pan/frame-060.png -> OK
+res://.local/p02-pan/frame-061.png -> OK
+res://.local/p02-pan/frame-062.png -> OK
+res://.local/p02-pan/frame-063.png -> OK
+res://.local/p02-pan/frame-064.png -> OK
+res://.local/p02-pan/frame-065.png -> OK
+res://.local/p02-pan/frame-066.png -> OK
+res://.local/p02-pan/frame-067.png -> OK
+res://.local/p02-pan/frame-068.png -> OK
+res://.local/p02-pan/frame-069.png -> OK
+res://.local/p02-pan/frame-070.png -> OK
+res://.local/p02-pan/frame-071.png -> OK
+res://.local/p02-pan/frame-072.png -> OK
+res://.local/p02-pan/frame-073.png -> OK
+res://.local/p02-pan/frame-074.png -> OK
+res://.local/p02-pan/frame-075.png -> OK
+res://.local/p02-pan/frame-076.png -> OK
+res://.local/p02-pan/frame-077.png -> OK
+res://.local/p02-pan/frame-078.png -> OK
+res://.local/p02-pan/frame-079.png -> OK
+res://.local/p02-pan/frame-080.png -> OK
+res://.local/p02-pan/frame-081.png -> OK
+res://.local/p02-pan/frame-082.png -> OK
+res://.local/p02-pan/frame-083.png -> OK
+P02 capture complete. 84 frames, maximum camera-plane snap error 0.000244 px.

@@ -1,0 +1,22 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3060
+
+WARNING: instance_reset_physics_interpolation() is deprecated.
+   at: _instance_reset_physics_interpolation_bind_compat_104269 (servers/rendering/rendering_server.compat.inc:58)
+   GDScript backtrace (most recent call first):
+       [0] build (res://scenes/world/world_terrain_presentation.gd:23)
+       [1] _present (res://scenes/world/world_demo.gd:267)
+       [2] _present (res://scenes/construction/construction_demo.gd:46)
+       [3] _generate (res://scenes/world/world_demo.gd:238)
+P02 seed=14791 generation_ms=1541 publish_ms=4981 startup_ms=6539 resources=2825 vegetation=3882 start=(203, 234) regions=9
+res://docs/evidence/P03/corrective-overview.png -> OK
+res://docs/evidence/P03/corrective-boundary-0.png -> OK
+res://docs/evidence/P03/corrective-boundary-1.png -> OK
+res://docs/evidence/P03/corrective-boundary-2.png -> OK
+res://docs/evidence/P03/corrective-boundary-3.png -> OK
+P03 fence visual replacement preserved data=true
+P03 evidence bridge traversable cells=15
+P03 building visual replacement preserved data=true
+P03 vegetation visual replacement preserved data=true
+P03 evidence save round trip=true structures=2 infrastructure=6
+P03 capture complete. Road fixture=true fence fixture=true

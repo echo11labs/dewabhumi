@@ -1,0 +1,18 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3060
+
+WARNING: instance_reset_physics_interpolation() is deprecated.
+   at: _instance_reset_physics_interpolation_bind_compat_104269 (servers/rendering/rendering_server.compat.inc:58)
+P02 seed=14791 generation_ms=1193 publish_ms=3685 startup_ms=4893 resources=2825 vegetation=3882 start=(203, 234) regions=9
+P03 PERF empty fps=268.8 p95_ms=3.839 p99_ms=4.199 vram_mib=257.0 draws=1326
+P03 placed structures=50
+P03 PERF buildings-50 fps=280.3 p95_ms=3.927 p99_ms=4.033 vram_mib=258.4 draws=1353
+P03 placed structures=100
+P03 PERF buildings-100 fps=270.8 p95_ms=4.080 p99_ms=4.132 vram_mib=259.6 draws=1410
+P03 placed structures=250
+P03 PERF buildings-250 fps=261.0 p95_ms=4.328 p99_ms=4.384 vram_mib=263.0 draws=1513
+P03 infrastructure cases=["road", "fence", "field", "enclosure", "bridge"]
+P03 churn count=100 wall_ms=416.477
+P03 PERF infrastructure-and-preview fps=259.3 p95_ms=4.332 p99_ms=4.387 vram_mib=265.1 draws=1523
+P03 persistence save_ok=true reload_identical=true save_ms=69.303 load_ms=259.233 navigation_query_ms=1.450 path_cells=15
+P03 placement validation_ms_p95=0.1850 navigation_occupancy_update_ms_p95=0.0210
