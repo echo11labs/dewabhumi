@@ -1,0 +1,10 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3060
+
+WARNING: instance_reset_physics_interpolation() is deprecated.
+   at: _instance_reset_physics_interpolation_bind_compat_104269 (servers/rendering/rendering_server.compat.inc:58)
+P02 seed=14791 generation_ms=1284 publish_ms=5851 startup_ms=7151 resources=2825 vegetation=3882 start=(203, 234) regions=9
+P05.1 PERF camera=stationary people=100 cattle=30 speed=1x duration=10.00 fps=143.76 p50=6.576 p95=7.763 p99=9.739 max_frame=169.711 sim_ms=6.093 max_tick=163.718 nav_req=21 retries=6 abandoned=0 crops=156 animals=30 cpu_mib=0.0 gpu_ms=6.226 gpu_mib=356.5 conserved=true
+P05.1 PERF camera=stationary people=100 cattle=30 speed=4x duration=10.00 fps=93.79 p50=6.614 p95=11.935 p99=142.963 max_frame=367.529 sim_ms=20.432 max_tick=361.458 nav_req=146 retries=9 abandoned=0 crops=104 animals=30 cpu_mib=0.0 gpu_ms=6.142 gpu_mib=357.1 conserved=true
+WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+   at: cleanup (core/object/object.cpp:2663)

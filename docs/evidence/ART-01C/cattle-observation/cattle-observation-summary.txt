@@ -1,0 +1,9 @@
+ART-01C cattle observation
+frames logged: 1439
+activity frames: { "walking": 336, "idle": 378, "grazing": 240, "drinking": 183, "returning_to_shelter": 47, "resting": 255 }
+walking frames: 745
+heading error mean/p95/max (deg): 13.2 / 69.2 / 134.7
+turn rate max (deg/s): 6442
+animation clips: { "walk": 737, "iddle": 702 }
+shelter reached: true, left shelter again: true, save/load restored: true
+note: headings compare the rendered actor yaw with its measured world velocity; heading error is only sampled above 0.10 m/s.
