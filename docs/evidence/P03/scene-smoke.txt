@@ -1,0 +1,11 @@
+# Scene startup smoke tests
+
+Executed with Godot 4.6.3 and --headless --quit-after 240.
+
+- res://scenes/lab/visual_lab.tscn — exit 0
+- res://scenes/recovery/settlement.tscn — exit 0
+- res://scenes/art_direction/art_direction.tscn — exit 0
+- res://scenes/world/world_demo.tscn — exit 0
+- Windows P03 release entry point — exit 0
+
+Terrain3D's physics interpolation deprecation warning also appeared in the reference scenes.
